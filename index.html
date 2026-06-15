@@ -3,22 +3,22 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0">
 
     <!-- ============================================
      SEO META TAGS - ENHANCED FOR DISCOVERABILITY
      ============================================ -->
     <meta name="description"
-        content="Bonam Tarun | Google Student Ambassador & Data Analyst & AI-Powered Developer Portfolio. Specializing in Python, Machine Learning, Data Analytics, Power BI, and Cybersecurity solutions.">
+        content="Bonam Tarun | B.Tech CSE Graduate & Former Google Student Ambassador | Data Analyst & AI-Powered Developer Portfolio. Specializing in Python, Machine Learning, Data Analytics, Power BI, and Cybersecurity solutions.">
     <meta name="keywords"
-        content="Bonam Tarun, AI Data Analyst, Machine Learning Engineer, Python Developer, Google Student Ambassador, Data Analytics, Power BI, Cybersecurity, Portfolio, B.Tech CSE">
+        content="Bonam Tarun, AI Data Analyst, Machine Learning Engineer, Python Developer, Former Google Student Ambassador, B.Tech CSE Graduate, Data Analytics, Power BI, Cybersecurity, Portfolio">
     <meta name="author" content="Bonam Tarun">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph Tags for Social Media -->
     <meta property="og:title" content="Bonam Tarun - Data Analyst & AI-Powered Developer Portfolio">
     <meta property="og:description"
-        content="Google Student Ambassador specializing in AI, Machine Learning, and Data Analytics. Building real-world solutions with Python, Power BI, and cybersecurity tools.">
+        content="B.Tech Computer Science & Engineering Graduate and former Google Student Ambassador specializing in AI, Machine Learning, and Data Analytics. Building real-world solutions with Python, Power BI, and cybersecurity tools.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://yourdomain.com">
     <meta property="og:image" content="BTLOGO.jpg">
@@ -28,13 +28,13 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Bonam Tarun - Data Analyst & AI-Powered Developer">
     <meta name="twitter:description"
-        content="Google Student Ambassador | Data Analyst & AI-Powered Developer | Python Developer | Machine Learning Enthusiast">
+        content="B.Tech Computer Science & Engineering Graduate | Former Google Student Ambassador | Data Analyst & AI-Powered Developer | Python Developer | Machine Learning Enthusiast">
     <meta name="twitter:image" content="BTLOGO.jpg">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://yourdomain.com">
 
-    <title>Bonam Tarun | Data Analyst & AI-Powered Developer Portfolio - Google Student Ambassador</title>
+    <title>Bonam Tarun | Data Analyst & AI-Powered Developer Portfolio - B.Tech CSE Graduate</title>
 
     <!-- Preload critical images -->
     <link rel="preload" href="ptfolio.jpg" as="image">
@@ -76,6 +76,26 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
     <style>
+        /* ============================================
+           CHROME DPI / CROSS-BROWSER NORMALIZER
+           ============================================ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+            /* Lock base so Chrome DPI scaling doesn't shift rem units */
+            -webkit-text-size-adjust: 100%;
+            /* Prevent iOS/Chrome auto text inflation */
+            text-size-adjust: 100%;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            scroll-behavior: smooth;
+        }
+
         :where([class^="ri-"])::before {
             content: "\f3c2";
         }
@@ -1122,7 +1142,7 @@
             background: #780606;
             border-radius: 2px;
         }
-    
+
         /* ============================================
            BENTO GRID - PROJECT SECTION
            ============================================ */
@@ -1131,37 +1151,57 @@
             grid-template-columns: repeat(3, 1fr);
             gap: 1.25rem;
         }
-        @media (max-width: 1024px) { .bento-grid { grid-template-columns: repeat(2,1fr); } }
-        @media (max-width: 640px)  { .bento-grid { grid-template-columns: 1fr; } }
+
+        @media (max-width: 1024px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
 
         .bento-card {
-            background: rgba(26,26,26,0.55);
+            background: rgba(26, 26, 26, 0.55);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(255,255,255,0.07);
+            border: 1px solid rgba(255, 255, 255, 0.07);
             border-radius: 20px;
             overflow: hidden;
             display: flex;
             flex-direction: column;
             position: relative;
-            transition: transform 0.35s cubic-bezier(.4,0,.2,1),
-                        box-shadow 0.35s ease,
-                        border-color 0.35s ease,
-                        opacity 0.45s ease;
+            transition: transform 0.35s cubic-bezier(.4, 0, .2, 1),
+                box-shadow 0.35s ease,
+                border-color 0.35s ease,
+                opacity 0.45s ease;
             opacity: 0;
             transform: translateY(28px);
         }
+
         .bento-card.visible {
             opacity: 1;
             transform: translateY(0);
         }
+
         .bento-card:hover {
             transform: translateY(-8px) scale(1.015);
-            border-color: rgba(120,6,6,0.55);
-            box-shadow: 0 20px 55px rgba(120,6,6,0.32);
+            border-color: rgba(120, 6, 6, 0.55);
+            box-shadow: 0 20px 55px rgba(120, 6, 6, 0.32);
         }
-        .bento-card.hero { grid-column: span 2; }
-        @media (max-width: 640px) { .bento-card.hero { grid-column: span 1; } }
+
+        .bento-card.hero {
+            grid-column: span 2;
+        }
+
+        @media (max-width: 640px) {
+            .bento-card.hero {
+                grid-column: span 1;
+            }
+        }
 
         .bento-card.hidden-card {
             opacity: 0 !important;
@@ -1170,60 +1210,434 @@
             position: absolute;
             visibility: hidden;
         }
-        .bento-img-wrap { overflow: hidden; position: relative; flex-shrink: 0; }
-        .bento-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; }
-        .bento-card:hover .bento-img-wrap img { transform:scale(1.07); }
-        .bento-img-overlay {
-            position:absolute; inset:0;
-            background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,0.72) 100%);
-            opacity:0; transition:opacity 0.35s ease;
-            display:flex; align-items:center; justify-content:center;
+
+        .bento-img-wrap {
+            overflow: hidden;
+            position: relative;
+            flex-shrink: 0;
         }
-        .bento-card:hover .bento-img-overlay { opacity:1; }
-        .bento-body { padding:1.25rem; flex:1; display:flex; flex-direction:column; }
+
+        .bento-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.55s ease;
+        }
+
+        .bento-card:hover .bento-img-wrap img {
+            transform: scale(1.07);
+        }
+
+        .bento-img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 30%, rgba(0, 0, 0, 0.72) 100%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bento-card:hover .bento-img-overlay {
+            opacity: 1;
+        }
+
+        .bento-body {
+            padding: 1.25rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
         .bento-num {
-            position:absolute; top:-6px; right:14px;
-            font-size:6.5rem; font-weight:900; font-family:monospace;
-            color:rgba(255,255,255,0.07);
-            pointer-events:none; line-height:1; user-select:none;
-            letter-spacing:-4px;
+            position: absolute;
+            top: -6px;
+            right: 14px;
+            font-size: 6.5rem;
+            font-weight: 900;
+            font-family: monospace;
+            color: rgba(255, 255, 255, 0.07);
+            pointer-events: none;
+            line-height: 1;
+            user-select: none;
+            letter-spacing: -4px;
             transition: color 0.35s ease;
         }
-        .bento-card:hover .bento-num {
-            color: rgba(120,6,6,0.18);
-        }
-        .bento-title { font-size:1.2rem; font-weight:700; color:#fff; margin-bottom:0.35rem; }
-        .bento-card.hero .bento-title { font-size:1.5rem; }
-        .bento-sub  { font-size:0.8rem; font-style:italic; color:#780606; margin-bottom:0.6rem; }
-        .bento-desc { font-size:0.8rem; color:#9ca3af; line-height:1.6; margin-bottom:0.75rem; flex:1; }
-        .bento-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:0.9rem; }
-        .bento-tag  {
-            padding:3px 10px; border-radius:999px;
-            font-size:0.72rem; font-weight:500;
-            transition:transform 0.25s ease;
-        }
-        .bento-tag:hover { transform:translateY(-3px); }
-        .bento-btns { display:flex; gap:0.6rem; margin-top:auto; }
-        .bento-btn {
-            flex:1; padding:8px 12px; border-radius:10px;
-            font-size:0.8rem; font-weight:600;
-            display:flex; align-items:center; justify-content:center; gap:5px;
-            cursor:pointer; transition:all 0.25s ease; text-decoration:none;
-            border:none; outline:none;
-        }
-        .bento-btn-primary { background:#780606; color:#fff; }
-        .bento-btn-primary:hover { background:#9a0808; box-shadow:0 4px 18px rgba(120,6,6,0.45); }
-        .bento-btn-ghost {
-            background:rgba(255,255,255,0.07); color:#e5e7eb;
-            border:1px solid rgba(255,255,255,0.1);
-        }
-        .bento-btn-ghost:hover { background:#780606; border-color:#780606; color:#fff; }
-        .bento-btn-disabled { background:rgba(100,100,100,0.25); color:#6b7280; cursor:not-allowed; opacity:.65; }
 
-        </style>
+        .bento-card:hover .bento-num {
+            color: rgba(120, 6, 6, 0.30);
+        }
+
+        .bento-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.35rem;
+        }
+
+        .bento-card.hero .bento-title {
+            font-size: 1.5rem;
+        }
+
+        .bento-sub {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #780606;
+            margin-bottom: 0.6rem;
+        }
+
+        .bento-desc {
+            font-size: 0.8rem;
+            color: #9ca3af;
+            line-height: 1.6;
+            margin-bottom: 0.75rem;
+            flex: 1;
+        }
+
+        .bento-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.9rem;
+        }
+
+        .bento-tag {
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 500;
+            transition: transform 0.25s ease;
+        }
+
+        .bento-tag:hover {
+            transform: translateY(-3px);
+        }
+
+        .bento-btns {
+            display: flex;
+            gap: 0.6rem;
+            margin-top: auto;
+        }
+
+        .bento-btn {
+            flex: 1;
+            padding: 8px 12px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            text-decoration: none;
+            border: none;
+            outline: none;
+        }
+
+        .bento-btn-primary {
+            background: #780606;
+            color: #fff;
+        }
+
+        .bento-btn-primary:hover {
+            background: #9a0808;
+            box-shadow: 0 4px 18px rgba(120, 6, 6, 0.45);
+        }
+
+        .bento-btn-ghost {
+            background: rgba(255, 255, 255, 0.07);
+            color: #e5e7eb;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .bento-btn-ghost:hover {
+            background: #780606;
+            border-color: #780606;
+            color: #fff;
+        }
+
+        .bento-btn-disabled {
+            background: rgba(100, 100, 100, 0.25);
+            color: #6b7280;
+            cursor: not-allowed;
+            opacity: .65;
+        }
+
+        /* ============================================
+           PAGE LOADER
+           ============================================ */
+        #page-loader {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: #0d0d0d;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+        }
+
+        #page-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loader-logo {
+            font-size: 2rem;
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            background: linear-gradient(135deg, #ffffff 0%, #780606 60%, #ff4444 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: loader-pulse 1.5s ease-in-out infinite;
+        }
+
+        .loader-sub {
+            font-size: 0.75rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: #4b5563;
+        }
+
+        .loader-bar-track {
+            width: 200px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .loader-bar-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #780606, #ff4444);
+            border-radius: 999px;
+            animation: loader-fill 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        .loader-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .loader-dots span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #780606;
+            animation: loader-dot 1.2s ease-in-out infinite;
+        }
+
+        .loader-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .loader-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes loader-fill {
+            0% {
+                width: 0%;
+            }
+
+            40% {
+                width: 60%;
+            }
+
+            70% {
+                width: 85%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        @keyframes loader-pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.75;
+            }
+        }
+
+        @keyframes loader-dot {
+
+            0%,
+            80%,
+            100% {
+                transform: scale(0.6);
+                opacity: 0.4;
+            }
+
+            40% {
+                transform: scale(1.2);
+                opacity: 1;
+            }
+        }
+
+        /* ============================================
+           FLOATING BACKGROUND ICONS
+           ============================================ */
+        .sec-float-wrap {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .sec-float-icon {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+            opacity: 0;
+            animation: secIconDrift var(--dur, 9s) ease-in-out infinite;
+            animation-delay: var(--delay, 0s);
+            font-size: var(--sz, 2rem);
+            color: var(--clr, rgba(120, 6, 6, 0.25));
+            line-height: 1;
+        }
+
+        @keyframes secIconDrift {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(1);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: var(--op, 0.07);
+            }
+
+            50% {
+                transform: translateY(-28px) rotate(8deg) scale(1.08);
+                opacity: var(--op, 0.07);
+            }
+
+            90% {
+                opacity: var(--op, 0.07);
+            }
+
+            100% {
+                transform: translateY(0) rotate(0deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        /* Loader floating icons */
+        .ldr-icon {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+            font-size: var(--lsz, 1.4rem);
+            color: var(--lclr, #780606);
+            opacity: 0;
+            animation: ldrFloat var(--ldur, 4s) ease-in-out infinite;
+            animation-delay: var(--ldel, 0s);
+            line-height: 1;
+        }
+
+        @keyframes ldrFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg) scale(1);
+                opacity: 0;
+            }
+
+            15% {
+                opacity: var(--lop, 0.35);
+            }
+
+            50% {
+                transform: translateY(-22px) rotate(10deg) scale(1.1);
+                opacity: var(--lop, 0.35);
+            }
+
+            85% {
+                opacity: var(--lop, 0.35);
+            }
+        }
+    </style>
 </head>
 
 <body class="bg-secondary text-gray-100 min-h-screen relative overflow-x-hidden">
+
+    <!-- ======= PREMIUM PAGE LOADER ======= -->
+    <div id="page-loader" aria-hidden="true">
+
+        <!-- Colorful floating tech icons -->
+        <i class="ldr-icon ri-code-s-slash-line"
+            style="left:5%;  top:12%; --lsz:1.6rem; --lclr:#60a5fa; --ldur:5.2s; --ldel:0s;   --lop:0.40;"></i>
+        <i class="ldr-icon ri-database-2-line"
+            style="left:88%; top:8%;  --lsz:1.3rem; --lclr:#34d399; --ldur:4.8s; --ldel:0.5s; --lop:0.38;"></i>
+        <i class="ldr-icon ri-robot-2-line"
+            style="left:15%; top:80%; --lsz:1.8rem; --lclr:#c084fc; --ldur:6.1s; --ldel:1.0s; --lop:0.42;"></i>
+        <i class="ldr-icon ri-terminal-box-line"
+            style="left:80%; top:75%; --lsz:1.4rem; --lclr:#fb923c; --ldur:5.5s; --ldel:0.3s; --lop:0.36;"></i>
+        <i class="ldr-icon ri-cpu-line"
+            style="left:92%; top:45%; --lsz:1.5rem; --lclr:#f472b6; --ldur:4.3s; --ldel:1.5s; --lop:0.38;"></i>
+        <i class="ldr-icon ri-cloud-line"
+            style="left:3%;  top:50%; --lsz:1.7rem; --lclr:#22d3ee; --ldur:7.0s; --ldel:0.8s; --lop:0.35;"></i>
+        <i class="ldr-icon ri-bar-chart-2-line"
+            style="left:72%; top:18%; --lsz:1.3rem; --lclr:#facc15; --ldur:5.8s; --ldel:2.0s; --lop:0.40;"></i>
+        <i class="ldr-icon ri-shield-keyhole-line"
+            style="left:25%; top:10%; --lsz:1.4rem; --lclr:#f87171; --ldur:6.4s; --ldel:0.2s; --lop:0.36;"></i>
+        <i class="ldr-icon ri-git-branch-line"
+            style="left:55%; top:85%; --lsz:1.5rem; --lclr:#4ade80; --ldur:4.9s; --ldel:1.2s; --lop:0.38;"></i>
+        <i class="ldr-icon ri-python-line"
+            style="left:40%; top:5%;  --lsz:1.6rem; --lclr:#60a5fa; --ldur:5.3s; --ldel:0.7s; --lop:0.42;"></i>
+        <i class="ldr-icon ri-braces-line"
+            style="left:8%;  top:30%; --lsz:1.3rem; --lclr:#c084fc; --ldur:6.7s; --ldel:1.8s; --lop:0.34;"></i>
+        <i class="ldr-icon ri-table-line"
+            style="left:88%; top:60%; --lsz:1.4rem; --lclr:#34d399; --ldur:5.1s; --ldel:0.4s; --lop:0.36;"></i>
+        <i class="ldr-icon ri-layout-grid-line"
+            style="left:62%; top:6%;  --lsz:1.2rem; --lclr:#fb923c; --ldur:4.5s; --ldel:2.5s; --lop:0.38;"></i>
+        <i class="ldr-icon ri-function-line"
+            style="left:30%; top:88%; --lsz:1.5rem; --lclr:#facc15; --ldur:6.0s; --ldel:0.6s; --lop:0.40;"></i>
+        <i class="ldr-icon ri-github-fill"
+            style="left:75%; top:90%; --lsz:1.6rem; --lclr:#e5e7eb; --ldur:5.7s; --ldel:1.3s; --lop:0.30;"></i>
+        <i class="ldr-icon ri-brain-line"
+            style="left:48%; top:92%; --lsz:1.4rem; --lclr:#f472b6; --ldur:5.4s; --ldel:0.9s; --lop:0.38;"></i>
+        <i class="ldr-icon ri-wifi-line"
+            style="left:18%; top:55%; --lsz:1.3rem; --lclr:#22d3ee; --ldur:6.2s; --ldel:1.7s; --lop:0.34;"></i>
+        <i class="ldr-icon ri-mail-line"
+            style="left:93%; top:28%; --lsz:1.4rem; --lclr:#4ade80; --ldur:4.7s; --ldel:2.2s; --lop:0.36;"></i>
+
+        <!-- Center content -->
+        <div class="loader-logo">BONAM TARUN</div>
+        <div class="loader-sub">Portfolio &nbsp;·&nbsp; Loading</div>
+        <div class="loader-bar-track">
+            <div class="loader-bar-fill"></div>
+        </div>
+        <div class="loader-dots"><span></span><span></span><span></span></div>
+    </div>
+    <script>
+        // Hide loader once page is fully loaded
+        window.addEventListener('load', function () {
+            var loader = document.getElementById('page-loader');
+            if (!loader) return;
+            // Small delay so the bar reaches 100%
+            setTimeout(function () {
+                loader.classList.add('hidden');
+                setTimeout(function () { loader.remove(); }, 700);
+            }, 400);
+        });
+    </script>
+    <!-- ======= END LOADER ======= -->
+
     <canvas id="bg-canvas"></canvas>
     <!-- Skip to Content for Accessibility -->
     <a href="#main-content" class="skip-to-content">Skip to Content</a>
@@ -1318,8 +1732,8 @@
                         </h1>
                         <h2 class="text-2xl md:text-3xl font-mono text-white">Data Analyst & AI-Powered Developer</h2>
                         <p class="text-lg text-gray-300 leading-relaxed">
-                            <strong class="text-white">Google Student Ambassador</strong> and
-                            <strong class="text-white">final-year B.Tech Computer Science student</strong>
+                            <strong class="text-white">Former Google Student Ambassador</strong> and
+                            <strong class="text-white">B.Tech Computer Science Engineering Graduate</strong>
                             who turns data into decisions and ideas into working products. I work with
                             Power BI, SQL, and Python to find insights in data — and I use AI tools
                             like Claude, ChatGPT, and Gemini with prompt engineering to design, build,
@@ -1388,8 +1802,8 @@
                                 Who I Am ?
                             </h3>
                             <div class="space-y-6 text-gray-300 leading-relaxed text-lg">
-                                <p>
-                                    I'm a final-year B.Tech Computer Science student with hands-on experience
+                                 <p>
+                                    I'm a B.Tech Computer Science Engineering Graduate with hands-on experience
                                     in data analytics, web development, and AI-augmented development. I work
                                     with Power BI, SQL, Python, and Excel to find patterns in data and present
                                     them as clear, actionable insights.
@@ -2196,7 +2610,7 @@
         </script>
 
 
-                <!-- ============================================
+        <!-- ============================================
              PROJECTS SECTION - BENTO GRID
              ============================================ -->
         <section id="projects" class="py-20 bg-secondary relative border-t border-white/5 overflow-hidden">
@@ -2224,16 +2638,24 @@
                         <div class="bento-body">
                             <div class="bento-title">Phishing URL Detector</div>
                             <div class="bento-sub">Real-time malicious link detection</div>
-                            <p class="bento-desc"><strong>Problem:</strong> Users struggle to identify malicious links instantly.<br><strong>Result:</strong> Python + ML backend analyses URL patterns and flags threats in real time.</p>
+                            <p class="bento-desc"><strong>Problem:</strong> Users struggle to identify malicious links
+                                instantly.<br><strong>Result:</strong> Python + ML backend analyses URL patterns and
+                                flags threats in real time.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">Python</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(59,130,246,.15);color:#60a5fa;">Python</span>
                                 <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">ML</span>
-                                <span class="bento-tag" style="background:rgba(239,68,68,.15);color:#f87171;">HTML</span>
-                                <span class="bento-tag" style="background:rgba(74,222,128,.15);color:#4ade80;">JavaScript</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(239,68,68,.15);color:#f87171;">HTML</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(74,222,128,.15);color:#4ade80;">JavaScript</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-primary" onclick="handleViewProject('https://url-guardian.onrender.com','Phishing URL Detector')"><i class="ri-external-link-line"></i>Live Demo</button>
-                                <a href="https://github.com/bonamtarun/phishing-URL-detector.git" target="_blank" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
+                                <button class="bento-btn bento-btn-primary"
+                                    onclick="handleViewProject('https://url-guardian.onrender.com','Phishing URL Detector')"><i
+                                        class="ri-external-link-line"></i>Live Demo</button>
+                                <a href="https://github.com/bonamtarun/phishing-URL-detector.git" target="_blank"
+                                    class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2248,15 +2670,21 @@
                         <div class="bento-body">
                             <div class="bento-title">Smart AI Mate</div>
                             <div class="bento-sub">Voice-activated personal AI assistant</div>
-                            <p class="bento-desc">Speech-recognition Python system that executes hands-free commands and provides real-time responses.</p>
+                            <p class="bento-desc">Speech-recognition Python system that executes hands-free commands and
+                                provides real-time responses.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
                                 <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">ML</span>
-                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">Speech API</span>
+                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">Speech
+                                    API</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-primary" onclick="handleViewProject('https://ai-voice-assistant-theta.vercel.app','Smart AI Mate')"><i class="ri-external-link-line"></i>Live Demo</button>
-                                <a href="https://github.com/bonamtarun/AI-voice-assistant.git" target="_blank" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
+                                <button class="bento-btn bento-btn-primary"
+                                    onclick="handleViewProject('https://ai-voice-assistant-theta.vercel.app','Smart AI Mate')"><i
+                                        class="ri-external-link-line"></i>Live Demo</button>
+                                <a href="https://github.com/bonamtarun/AI-voice-assistant.git" target="_blank"
+                                    class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2271,15 +2699,22 @@
                         <div class="bento-body">
                             <div class="bento-title">Flipkart Sales Analytics</div>
                             <div class="bento-sub">Interactive Power BI Dashboard</div>
-                            <p class="bento-desc">Power BI + Excel pivot tables revealing category performance and payment trends from large datasets.</p>
+                            <p class="bento-desc">Power BI + Excel pivot tables revealing category performance and
+                                payment trends from large datasets.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">Power BI</span>
-                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">Excel</span>
-                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">Data Analysis</span>
+                                <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">Power
+                                    BI</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(52,211,153,.15);color:#34d399;">Excel</span>
+                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">Data
+                                    Analysis</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-primary" onclick="handleViewProject('https://app.powerbi.com/groups/me/reports/b241a48c-3651-4aab-9f0f-bf9fff729e81/5d74a44c09e528d4a007?experience=power-bi','Flipkart Sales Analytics')"><i class="ri-external-link-line"></i>Live Demo</button>
-                                <a href="https://github.com/bonamtarun/power-bi-dashboard-.git" target="_blank" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
+                                <button class="bento-btn bento-btn-primary"
+                                    onclick="handleViewProject('https://app.powerbi.com/groups/me/reports/b241a48c-3651-4aab-9f0f-bf9fff729e81/5d74a44c09e528d4a007?experience=power-bi','Flipkart Sales Analytics')"><i
+                                        class="ri-external-link-line"></i>Live Demo</button>
+                                <a href="https://github.com/bonamtarun/power-bi-dashboard-.git" target="_blank"
+                                    class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2289,19 +2724,25 @@
                         <div class="bento-num">04</div>
                         <div class="bento-img-wrap" style="height:170px;">
                             <img src="vim2.png" alt="Vulnerability Scanner" loading="lazy">
-                            <div class="bento-img-overlay"><i class="ri-shield-keyhole-line text-white text-4xl"></i></div>
+                            <div class="bento-img-overlay"><i class="ri-shield-keyhole-line text-white text-4xl"></i>
+                            </div>
                         </div>
                         <div class="bento-body">
                             <div class="bento-title">Vulnerability Scanner</div>
                             <div class="bento-sub">ML-powered security tool</div>
-                            <p class="bento-desc">ML-based scanner detects SQL injection and risky code patterns, flagging them for early mitigation.</p>
+                            <p class="bento-desc">ML-based scanner detects SQL injection and risky code patterns,
+                                flagging them for early mitigation.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
                                 <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">ML</span>
-                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">Static Analysis</span>
+                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">Static
+                                    Analysis</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-primary" onclick="handleViewProject('https://vulnerability-scanner-i42o.onrender.com/','Vulnerability Scanner')"><i class="ri-external-link-line"></i>Live Demo</button>
+                                <button class="bento-btn bento-btn-primary"
+                                    onclick="handleViewProject('https://vulnerability-scanner-i42o.onrender.com/','Vulnerability Scanner')"><i
+                                        class="ri-external-link-line"></i>Live Demo</button>
                                 <a href="#" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
@@ -2317,15 +2758,22 @@
                         <div class="bento-body">
                             <div class="bento-title">Driver Drowsiness Detection</div>
                             <div class="bento-sub">IoT-based real-time safety system</div>
-                            <p class="bento-desc">Python + OpenCV + MediaPipe monitors eye activity; Arduino triggers audio and motor alerts in real time.</p>
+                            <p class="bento-desc">Python + OpenCV + MediaPipe monitors eye activity; Arduino triggers
+                                audio and motor alerts in real time.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
-                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">OpenCV</span>
-                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe</span>
-                                <span class="bento-tag" style="background:rgba(6,182,212,.15);color:#22d3ee;">Arduino</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(52,211,153,.15);color:#34d399;">Python</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(59,130,246,.15);color:#60a5fa;">OpenCV</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(6,182,212,.15);color:#22d3ee;">Arduino</span>
                             </div>
                             <div class="bento-btns">
-                                <a href="https://github.com/bonamtarun/-Drowsiness-Detection-System" target="_blank" class="bento-btn bento-btn-ghost" style="flex:1"><i class="ri-github-fill"></i>View on GitHub</a>
+                                <a href="https://github.com/bonamtarun/-Drowsiness-Detection-System" target="_blank"
+                                    class="bento-btn bento-btn-ghost" style="flex:1"><i class="ri-github-fill"></i>View
+                                    on GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2340,16 +2788,26 @@
                         <div class="bento-body">
                             <div class="bento-title">StockIQ — Stock Market Analytics</div>
                             <div class="bento-sub">Big Data Analytics &amp; Profitability Prediction</div>
-                            <p class="bento-desc"><strong>Problem:</strong> Traditional forecasting methods lack real accuracy.<br><strong>Result:</strong> XGBoost + LSTM on RSI/MACD/Bollinger data achieves 80%+ accuracy. FastAPI backend + Power BI dashboard for data-driven investment decisions.</p>
+                            <p class="bento-desc"><strong>Problem:</strong> Traditional forecasting methods lack real
+                                accuracy.<br><strong>Result:</strong> XGBoost + LSTM on RSI/MACD/Bollinger data achieves
+                                80%+ accuracy. FastAPI backend + Power BI dashboard for data-driven investment
+                                decisions.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">Python</span>
-                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">XGBoost / LSTM</span>
-                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">Power BI</span>
-                                <span class="bento-tag" style="background:rgba(168,85,247,.15);color:#c084fc;">FastAPI</span>
-                                <span class="bento-tag" style="background:rgba(6,182,212,.15);color:#22d3ee;">MySQL</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(234,179,8,.15);color:#facc15;">Python</span>
+                                <span class="bento-tag" style="background:rgba(52,211,153,.15);color:#34d399;">XGBoost /
+                                    LSTM</span>
+                                <span class="bento-tag" style="background:rgba(59,130,246,.15);color:#60a5fa;">Power
+                                    BI</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(168,85,247,.15);color:#c084fc;">FastAPI</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(6,182,212,.15);color:#22d3ee;">MySQL</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-primary" onclick="handleViewProject('https://stock-market-prediction-git-main-utia-369s-projects.vercel.app/','StockIQ')"><i class="ri-external-link-line"></i>Live Demo</button>
+                                <button class="bento-btn bento-btn-primary"
+                                    onclick="handleViewProject('https://stock-market-prediction-git-main-utia-369s-projects.vercel.app/','StockIQ')"><i
+                                        class="ri-external-link-line"></i>Live Demo</button>
                                 <a href="#" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
@@ -2365,15 +2823,21 @@
                         <div class="bento-body">
                             <div class="bento-title">NeonAir Pro</div>
                             <div class="bento-sub">Gesture Drawing Application</div>
-                            <p class="bento-desc">MediaPipe AI tracks webcam hand gestures — Draw, Move, Erase, Pause — mapped to canvas with AR overlay &amp; PNG export.</p>
+                            <p class="bento-desc">MediaPipe AI tracks webcam hand gestures — Draw, Move, Erase, Pause —
+                                mapped to canvas with AR overlay &amp; PNG export.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe AI</span>
-                                <span class="bento-tag" style="background:rgba(239,68,68,.15);color:#f87171;">HTML5 Canvas</span>
-                                <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">Vanilla JS</span>
+                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe
+                                    AI</span>
+                                <span class="bento-tag" style="background:rgba(239,68,68,.15);color:#f87171;">HTML5
+                                    Canvas</span>
+                                <span class="bento-tag" style="background:rgba(234,179,8,.15);color:#facc15;">Vanilla
+                                    JS</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-disabled" disabled><i class="ri-time-line"></i>Yet to Deploy</button>
-                                <a href="https://github.com/bonamtarun/neonair-pro" target="_blank" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
+                                <button class="bento-btn bento-btn-disabled" disabled><i class="ri-time-line"></i>Yet to
+                                    Deploy</button>
+                                <a href="https://github.com/bonamtarun/neonair-pro" target="_blank"
+                                    class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2388,15 +2852,21 @@
                         <div class="bento-body">
                             <div class="bento-title">AURA — Gesture Combat</div>
                             <div class="bento-sub">AI-powered Gesture Combat Game</div>
-                            <p class="bento-desc">MediaPipe PoseLandmarker + Three.js 3D effects + Web Audio SFX — 2-player real-time browser combat on live webcam.</p>
+                            <p class="bento-desc">MediaPipe PoseLandmarker + Three.js 3D effects + Web Audio SFX —
+                                2-player real-time browser combat on live webcam.</p>
                             <div class="bento-tags">
-                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe AI</span>
-                                <span class="bento-tag" style="background:rgba(168,85,247,.15);color:#c084fc;">Three.js</span>
-                                <span class="bento-tag" style="background:rgba(6,182,212,.15);color:#22d3ee;">Web Audio API</span>
+                                <span class="bento-tag" style="background:rgba(251,146,60,.15);color:#fb923c;">MediaPipe
+                                    AI</span>
+                                <span class="bento-tag"
+                                    style="background:rgba(168,85,247,.15);color:#c084fc;">Three.js</span>
+                                <span class="bento-tag" style="background:rgba(6,182,212,.15);color:#22d3ee;">Web Audio
+                                    API</span>
                             </div>
                             <div class="bento-btns">
-                                <button class="bento-btn bento-btn-disabled" disabled><i class="ri-time-line"></i>Yet to Deploy</button>
-                                <a href="https://github.com/bonamtarun/gesture-combat-game" target="_blank" class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
+                                <button class="bento-btn bento-btn-disabled" disabled><i class="ri-time-line"></i>Yet to
+                                    Deploy</button>
+                                <a href="https://github.com/bonamtarun/gesture-combat-game" target="_blank"
+                                    class="bento-btn bento-btn-ghost"><i class="ri-github-fill"></i>GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -2413,31 +2883,31 @@
         </section>
 
         <script>
-        (function () {
-            const grid  = document.getElementById('bento-grid');
-            if (!grid) return;
-            const cards = Array.from(grid.querySelectorAll('.bento-card'));
+            (function () {
+                const grid = document.getElementById('bento-grid');
+                if (!grid) return;
+                const cards = Array.from(grid.querySelectorAll('.bento-card'));
 
-            // Scroll-reveal with stagger
-            const io = new IntersectionObserver((entries) => {
-                entries.forEach((e, i) => {
-                    if (e.isIntersecting) {
-                        setTimeout(() => e.target.classList.add('visible'), i * 90);
-                        io.unobserve(e.target);
-                    }
-                });
-            }, { threshold: 0.08 });
-            cards.forEach(c => io.observe(c));
+                // Scroll-reveal with stagger
+                const io = new IntersectionObserver((entries) => {
+                    entries.forEach((e, i) => {
+                        if (e.isIntersecting) {
+                            setTimeout(() => e.target.classList.add('visible'), i * 90);
+                            io.unobserve(e.target);
+                        }
+                    });
+                }, { threshold: 0.08 });
+                cards.forEach(c => io.observe(c));
 
-            // Heading reveal
-            const h = document.querySelector('#projects .hidden-heading');
-            if (h) new IntersectionObserver(([e]) => {
-                if (e.isIntersecting) e.target.classList.add('visible-heading');
-            }, { threshold: 0.3 }).observe(h);
-        })();
+                // Heading reveal
+                const h = document.querySelector('#projects .hidden-heading');
+                if (h) new IntersectionObserver(([e]) => {
+                    if (e.isIntersecting) e.target.classList.add('visible-heading');
+                }, { threshold: 0.3 }).observe(h);
+            })();
         </script>
 
-<template id="more-projects-hidden">
+        <template id="more-projects-hidden">
             <!-- ============================================
      PROJECTS SECTION 2 (DUPLICATE)
      ============================================ -->
@@ -2923,7 +3393,7 @@
                                 class="relative w-full h-full flex items-center justify-center transition-all duration-300">
                                 <!-- Default State -->
                                 <i
-                                    class="ri-code-s-slash-line text-9xl text-white/50 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]"></i>
+                                    class="ri-code-s-slash-line text-9xl text-white/50 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.18)]"></i>
                             </div>
                         </div>
                     </div>
@@ -2968,7 +3438,7 @@
                                 <div>
                                     <h4 class="text-lg font-bold text-white">Google Student Ambassador</h4>
                                     <div class="text-sm font-medium mb-1">
-                                        <span class="text-blue-400">Google</span> <span class="text-gray-500">�</span>
+                                        <span class="text-blue-400">Google</span> <span class="text-gray-500">•</span>
                                         <span class="text-gray-400">
                                             2025</span>
                                     </div>
@@ -2996,7 +3466,7 @@
                                     </h4>
                                     <div class="text-sm font-medium mb-1">
                                         <span class="text-purple-400">Aditya University</span> <span
-                                            class="text-gray-500">�</span> <span class="text-gray-400">2025</span>
+                                            class="text-gray-500">•</span> <span class="text-gray-400">2025</span>
                                     </div>
                                     <p class="text-gray-400 text-sm">Hosted a national-level youth festival
                                         after 9
@@ -3023,7 +3493,7 @@
                                     <h4 class="text-lg font-bold text-white">Led Power BI Workshop</h4>
                                     <div class="text-sm font-medium mb-1">
                                         <span class="text-yellow-400">Aditya University</span> <span
-                                            class="text-gray-500">�</span> <span class="text-gray-400">2024</span>
+                                            class="text-gray-500">•</span> <span class="text-gray-400">2024</span>
                                     </div>
                                     <p class="text-gray-400 text-sm">Conducted hands-on sessions on data
                                         visualization and analytics using Power BI.</p>
@@ -3047,7 +3517,7 @@
                                     <h4 class="text-lg font-bold text-white">NCC 'A' Certificate</h4>
                                     <div class="text-sm font-medium mb-1">
                                         <span class="text-green-400">National Cadet Corps</span> <span
-                                            class="text-gray-500">�</span> <span class="text-gray-400">2020</span>
+                                            class="text-gray-500">•</span> <span class="text-gray-400">2020</span>
                                     </div>
                                     <p class="text-gray-400 text-sm">Completed training emphasizing discipline,
                                 </div>
@@ -3313,8 +3783,7 @@
                     class="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-20 max-w-6xl mx-auto relative z-20">
 
                     <!-- Left Column: Character -->
-                    <div id="lottieCharacter"
-                        class="w-full max-w-[400px] h-[400px] transition-opacity duration-1000">
+                    <div id="lottieCharacter" class="w-full max-w-[400px] h-[400px] transition-opacity duration-1000">
                         <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs"
                             type="module"></script>
                         <dotlottie-player
@@ -5525,7 +5994,7 @@
                 // Reset Spotlight on Leave
                 pill.addEventListener('mouseleave', () => {
                     if (spotlightContainer) {
-                        spotlightContainer.innerHTML = '<i class="ri-code-s-slash-line text-9xl text-white/50 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]"></i>';
+                        spotlightContainer.innerHTML = '<i class="ri-code-s-slash-line text-9xl text-white/50 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.18)]"></i>';
                     }
                 });
             });
@@ -5839,6 +6308,74 @@
             });
         });
     </script>
+
+    <script>
+        /* ============================================
+           FLOATING SECTION BACKGROUND ICONS
+           ============================================ */
+        (function () {
+            const SECTION_MAP = {
+                'hero': { icons: ['ri-code-s-slash-line', 'ri-robot-2-line', 'ri-database-2-line', 'ri-terminal-box-line', 'ri-cpu-line', 'ri-cloud-line', 'ri-braces-line', 'ri-function-line'], clr: 'rgba(120,6,6,0.35)' },
+                'about': { icons: ['ri-user-3-line', 'ri-brain-line', 'ri-lightbulb-flash-line', 'ri-graduation-cap-line', 'ri-heart-pulse-line', 'ri-focus-3-line'], clr: 'rgba(255,255,255,0.18)' },
+                'experience': { icons: ['ri-briefcase-line', 'ri-building-2-line', 'ri-award-line', 'ri-team-line', 'ri-presentation-line', 'ri-pie-chart-line'], clr: 'rgba(59,130,246,0.30)' },
+                'projects': { icons: ['ri-folder-open-line', 'ri-github-fill', 'ri-code-box-line', 'ri-layout-grid-line', 'ri-links-line', 'ri-tools-line'], clr: 'rgba(120,6,6,0.35)' },
+                'projects-2': { icons: ['ri-folder-open-line', 'ri-github-fill', 'ri-code-box-line', 'ri-layout-grid-line'], clr: 'rgba(120,6,6,0.30)' },
+                'skills': { icons: ['ri-code-line', 'ri-database-line', 'ri-bar-chart-line', 'ri-shield-keyhole-line', 'ri-table-line', 'ri-javascript-line', 'ri-python-line', 'ri-git-branch-line'], clr: 'rgba(168,85,247,0.30)' },
+                'achievements': { icons: ['ri-trophy-line', 'ri-medal-line', 'ri-star-line', 'ri-award-fill', 'ri-verified-badge-line', 'ri-thumb-up-line'], clr: 'rgba(234,179,8,0.32)' },
+                'contact': { icons: ['ri-mail-line', 'ri-send-plane-line', 'ri-phone-line', 'ri-linkedin-box-fill', 'ri-github-fill', 'ri-map-pin-line'], clr: 'rgba(52,211,153,0.30)' }
+            };
+
+            const ICON_COUNT = 20; // icons per section
+
+            function rand(min, max) { return Math.random() * (max - min) + min; }
+
+            function spawnIcons(section, cfg) {
+                // Ensure section is relatively/absolutely positioned
+                const pos = getComputedStyle(section).position;
+                if (pos === 'static') section.style.position = 'relative';
+
+                const wrap = document.createElement('div');
+                wrap.className = 'sec-float-wrap';
+                section.insertBefore(wrap, section.firstChild);
+
+                const pool = cfg.icons;
+                for (let i = 0; i < ICON_COUNT; i++) {
+                    const el = document.createElement('i');
+                    const iconClass = pool[i % pool.length];
+                    el.className = iconClass;
+                    el.classList.add('sec-float-icon');
+
+                    // Random position
+                    el.style.left = rand(2, 95) + '%';
+                    el.style.top = rand(2, 95) + '%';
+
+                    // Random size between 1.4rem and 3.5rem
+                    const sz = rand(1.0, 2.4).toFixed(2) + 'rem';
+                    el.style.setProperty('--sz', sz);
+
+                    // Random duration 7s–16s, delay 0–8s
+                    el.style.setProperty('--dur', rand(7, 16).toFixed(1) + 's');
+                    el.style.setProperty('--delay', rand(0, 8).toFixed(1) + 's');
+
+                    // Random opacity 0.04–0.1
+                    el.style.setProperty('--op', rand(0.09, 0.20).toFixed(3));
+
+                    // Color from section config
+                    el.style.setProperty('--clr', cfg.clr);
+
+                    wrap.appendChild(el);
+                }
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                Object.entries(SECTION_MAP).forEach(function ([id, cfg]) {
+                    const sec = document.getElementById(id);
+                    if (sec) spawnIcons(sec, cfg);
+                });
+            });
+        })();
+    </script>
+
 </body>
 
 </html>
