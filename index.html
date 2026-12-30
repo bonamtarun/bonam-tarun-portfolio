@@ -728,11 +728,16 @@
    MOBILE MENU STYLES
    ============================================ */
         #mobileNav {
+            background: rgba(18, 18, 22, 0.96);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.75);
             transform: translateY(-10px);
             opacity: 0;
             visibility: hidden;
             transition: all 0.3s ease;
-            z-index: 40;
+            z-index: 60;
         }
 
         #mobileNav.active {
@@ -741,12 +746,28 @@
             visibility: visible;
         }
 
+        #mobileNav a {
+            color: #f3f4f6;
+            font-weight: 500;
+        }
+
+        #mobileNav a:hover,
+        #mobileNav a:focus {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #mobileMenuBtn {
+            color: #ffffff;
+        }
+
         #mobileMenuBtn .ri-close-line {
             display: none;
         }
 
         #mobileMenuBtn.active .ri-close-line {
             display: block;
+            color: #ffffff;
         }
 
         #mobileMenuBtn.active .ri-menu-line {
@@ -1675,7 +1696,7 @@
 
                 <!-- Mobile Menu Button -->
                 <button id="mobileMenuBtn"
-                    class="md:hidden w-12 h-12 flex items-center justify-center text-2xl hover:text-primary transition-colors focus:text-primary focus:outline-none z-[60] relative"
+                    class="md:hidden w-12 h-12 flex items-center justify-center text-2xl text-white hover:text-gray-200 transition-colors focus:text-white focus:outline-none z-[60] relative"
                     aria-label="Toggle Navigation Menu" aria-expanded="false">
                     <i class="ri-menu-line"></i>
                     <i class="ri-close-line"></i>
@@ -1684,7 +1705,7 @@
 
             <!-- Mobile Navigation (Hidden by default) -->
             <div id="mobileNav"
-                class="md:hidden absolute top-full left-0 right-0 glass mt-2 mx-6 rounded-lg p-4 backdrop-blur-lg border border-gray-700 max-h-[70vh] overflow-y-auto"
+                class="md:hidden absolute top-full left-0 right-0 mt-2 mx-6 rounded-xl p-4 max-h-[70vh] overflow-y-auto"
                 aria-hidden="true">
                 <div class="flex flex-col space-y-3">
                     <a href="#hero"
@@ -1742,7 +1763,7 @@
 
                         <!-- Actions & Status -->
                         <div class="mt-12 flex flex-wrap items-center gap-6">
-                            <button onclick="window.open('B__Tarun.pdf', '_blank'); removeFocusAfterClick();"
+                            <button onclick="window.open('BTarun_DA.pdf', '_blank'); removeFocusAfterClick();"
                                 class="download-btn bg-primary text-white px-8 py-3 rounded-button hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-secondary view-resume-btn font-bold">
                                 View Resume
                             </button>
@@ -1838,12 +1859,12 @@
 
                             <div class="flex-1 flex flex-col justify-center space-y-4 relative z-10">
                                 <div>
-                                    <h4 class="text-lg font-bold text-white">Aditya Engineering College</h4>
+                                    <h4 class="text-lg font-bold text-white">Aditya University</h4>
                                     <div class="flex items-center justify-between mb-2 mt-1">
                                         <p class="text-primary text-sm font-semibold">2022 - 2026</p>
                                         <div
                                             class="text-gray-300 text-xs font-bold leading-none bg-white/10 border border-white/10 px-2.5 py-1 rounded">
-                                            CGPA: 7.86 / 10</div>
+                                            CGPA: 7.97 / 10</div>
                                     </div>
                                     <p class="text-gray-400 text-base">B.Tech in Computer Science & Engineering</p>
                                 </div>
@@ -4253,8 +4274,8 @@
                     const downloadLink = document.createElement('a');
 
                     // Set the download link properties - using a query parameter to force download
-                    downloadLink.href = 'B__Tarun.pdf?download=1';
-                    downloadLink.download = 'B__Tarun.pdf';
+                    downloadLink.href = 'BTarun_DA.pdf?download=1';
+                    downloadLink.download = 'BTarun_DA.pdf';
 
                     // Set additional attributes to force download
                     downloadLink.setAttribute('target', '_blank');
@@ -4408,8 +4429,8 @@
                     case 'download':
                         // Trigger download logic
                         const downloadLink = document.createElement('a');
-                        downloadLink.href = 'B__Tarun.pdf';
-                        downloadLink.download = 'B__Tarun.pdf';
+                        downloadLink.href = 'BTarun_DA.pdf';
+                        downloadLink.download = 'BTarun_DA.pdf';
                         downloadLink.target = '_blank';
                         document.body.appendChild(downloadLink);
                         downloadLink.click();
